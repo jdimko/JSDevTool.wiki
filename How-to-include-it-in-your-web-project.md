@@ -1,0 +1,1 @@
+It's fair straight-foreword. Just copy/paste the JavaScript file (toolsPanel.js) to your project and reference it in the master page.
